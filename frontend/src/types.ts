@@ -42,3 +42,20 @@ export interface DayExpenses {
   expenses: Expense[];
   total: number;
 }
+
+export interface Category {
+  id: number;
+  name: string;
+  created_at: string;
+  updated_at: string;
+}
+
+export interface CategoryFormData {
+  name: string;
+}
+
+// for dynamic dropdown. new categories added automatically appears on dropdown
+export interface CategoryList {
+  id: number;
+  name: string;
+}
