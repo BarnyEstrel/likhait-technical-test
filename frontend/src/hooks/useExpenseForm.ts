@@ -71,7 +71,9 @@ export function useExpenseForm({ initialData, onSubmit }: UseExpenseFormProps) {
         date: formatDate(new Date()),
       });
       setErrors({});
+      alert("Expense saved/updated successfully!");
     } catch (error) {
+      alert("Something went wrong!");
       console.error("Form submission error:", error);
     } finally {
       setIsSubmitting(false);
